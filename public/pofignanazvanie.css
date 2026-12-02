@@ -611,3 +611,24 @@ border-color: #19003a !important;
 .leaflet-control-attribution {
     display: none !important;
 }
+
+.map-navbar-grid {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr; /* Левая часть - 1fr, Центр - по размеру текста, Правая - 1fr */
+    align-items: center;
+    width: 100%;
+    gap: 15px;
+}
+
+/* Адаптив для мобильных телефонов (чтобы кнопки не сжимались в кашу) */
+@media (max-width: 991.98px) {
+    .map-navbar-grid {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 15px !important;
+    }
+    
+    .map-navbar-grid > div {
+        justify-content: center !important; /* Центрируем всё на мобилке */
+    }
+}
