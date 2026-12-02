@@ -608,3 +608,6 @@ border-color: #19003a !important;
 .logo-demiurga{
     width: 100px !important;
 }
+.leaflet-control-attribution {
+    display: none !important;
+}
