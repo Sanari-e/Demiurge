@@ -28,7 +28,6 @@
 
 
 <nav class="navbar navbar-expand-lg mb-3" style="background-color: rgb(255, 214, 167);">
-    <!-- 👇 Используем Grid: 3 колонки (левая 1fr, центр auto, правая 1fr) -->
     <div class="container-fluid map-navbar-grid">
         
         <!-- Левая колонка -->
@@ -46,7 +45,8 @@
             
             <button id="toggleMarkerModeBtn" class="btn btn-primary btn-sm" style="background-color: #8e44ad; border: none; display: none;">📍 Режим маркеров</button>
             
-            <div id="mapActions" style="display: none;" class="gap-2 d-flex">
+            <!-- 👇 Убрали класс d-flex отсюда, оставили только gap-2 -->
+            <div id="mapActions" style="display: none; gap: 10px;">
                 <button id="editMapBtn" class="btn btn-warning btn-sm">Редактировать</button>
                 <button id="clearMarkersBtn" class="btn btn-secondary btn-sm">Очистить маркеры</button>
                 <button id="deleteMapBtn" class="btn btn-danger btn-sm">Удалить мир</button>
