@@ -601,6 +601,10 @@ border-color: #19003a !important;
   }
 }
 
+.leaflet-attribution-flag {
+    display: none !important;
+}
+
 .logo-demiurga{
     width: 100px !important;
 }
