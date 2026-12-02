@@ -30,10 +30,14 @@
 <nav class="navbar navbar-expand-lg mb-3" style="background-color: rgb(255, 214, 167);">
         <div class="container-fluid container-fluid position-relative d-flex justify-content-between align-items-center">
             <a class="navbar-brand glav" href="Karti.html">← Вернуться в Атлас</a>
-            <h4 id="mapTitle" class="mb-0 position-absolute start-50 translate-middle-x" style="font-family: 'MedievalSharp'; color: #2b1140;">Загрузка...</h4>
-            <button id="toggleMarkerModeBtn" class="btn btn-primary btn-sm" style="background-color: #8e44ad; border: none;">📍 Режим маркеров</button>
+
+        <h4 id="mapTitle" class="mb-0 position-absolute start-50 translate-middle-x" style="font-family: 'MedievalSharp'; color: #2b1140; z-index: 1;">Загрузка...</h4>
+
+        <div class="d-flex gap-2 align-items-center ms-auto" style="z-index: 2;">
+
+            <button id="toggleMarkerModeBtn" class="btn btn-primary btn-sm" style="background-color: #8e44ad; border: none; display: none;">📍 Режим маркеров</button>
+
             <div id="mapActions" style="display: none;" class="gap-2">
-                
                 <button id="editMapBtn" class="btn btn-warning btn-sm">Редактировать</button>
                 <button id="clearMarkersBtn" class="btn btn-secondary btn-sm">Очистить маркеры</button>
                 <button id="deleteMapBtn" class="btn btn-danger btn-sm">Удалить мир</button>
