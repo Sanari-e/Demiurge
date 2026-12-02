@@ -147,7 +147,7 @@ a, a:link, a:visited, a:hover, a:active, a:focus {
      padding: 20px;
      justify-self: center;
     align-items: center;
-     border-radius: 12%;
+     border-radius: 50px;
     flex-direction: column;
 }
 
