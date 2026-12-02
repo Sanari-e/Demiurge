@@ -165,7 +165,7 @@ a, a:link, a:visited, a:hover, a:active, a:focus {
     width: 100%;
     flex-grow: 1;
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); 
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); 
     gap: 20px; 
     padding: 10px;
     overflow-y: auto; 
@@ -586,6 +586,12 @@ border-color: #19003a !important;
   }
   .logo-demiurga{
     width: 50px !important;
+}
+#articlesGrid {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); 
+}
+#articleModalBtn {
+    width: 50px;
 }
 }
 
